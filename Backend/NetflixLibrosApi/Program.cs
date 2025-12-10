@@ -15,6 +15,10 @@ builder.Services.AddControllers();
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
+// Registrar ReseñaService para inyección de dependencias
+builder.Services.AddScoped<Libribook.Services.ReseñaService>(_ =>
+    new Libribook.Services.ReseñaService(builder.Configuration.GetConnectionString("DefaultConnection")));
+
 builder.Services.AddCors(options =>
 {
     options.AddPolicy("AllowReact", policy =>

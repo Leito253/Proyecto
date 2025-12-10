@@ -20,15 +20,9 @@ namespace Libribook.Controllers
         [HttpPost]
         public IActionResult CrearReseña([FromBody] ReseñaCreateDTO dto)
         {
-            try
-            {
                 var nueva = _reseñaService.CrearReseña(dto);
                 return Ok(nueva);
-            }
-            catch (Exception ex)
-            {
-                return BadRequest(new { mensaje = ex.Message });
-            }
+           
         }
 
         [HttpGet("libro/{idLibro}")]

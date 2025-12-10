@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "xF0nAeUDs9yhtuLjMm00XOZ66PL6amDPlesDWZJ6oQo=",
+  "Hash": "OWlQ+/iQCaphr2wsR9Y/Gjl0wY0KjoFFFwM90vUWipA=",
   "Source": "NetflixLibrosApi",
   "BasePath": "_content/NetflixLibrosApi",
   "Mode": "Default",
@@ -739,6 +739,25 @@
       "OriginalItemSpec": "wwwroot/Archivos/PDFS/it.pdf"
     },
     {
+      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/Kybalion.pdf",
+      "SourceId": "NetflixLibrosApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "BasePath": "_content/NetflixLibrosApi",
+      "RelativePath": "Archivos/PDFS/Kybalion.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/Archivos/PDFS/Kybalion.pdf"
+    },
+    {
       "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/LaGuerraDeLosEnanos.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
@@ -1062,6 +1081,25 @@
       "OriginalItemSpec": "wwwroot/Archivos/Portadas/AcercaDelAlma.jpeg"
     },
     {
+      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/AlasDeHierro.jpg",
+      "SourceId": "NetflixLibrosApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "BasePath": "_content/NetflixLibrosApi",
+      "RelativePath": "Archivos/Portadas/AlasDeHierro.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/Archivos/Portadas/AlasDeHierro.jpg"
+    },
+    {
       "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/AlasDeHierro.webp",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
@@ -1079,6 +1117,25 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot/Archivos/Portadas/AlasDeHierro.webp"
+    },
+    {
+      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/AlasDeSangre1.jpg",
+      "SourceId": "NetflixLibrosApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "BasePath": "_content/NetflixLibrosApi",
+      "RelativePath": "Archivos/Portadas/AlasDeSangre1.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/Archivos/Portadas/AlasDeSangre1.jpg"
     },
     {
       "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/AlasDeSangre1.webp",
@@ -1233,6 +1290,25 @@
       "OriginalItemSpec": "wwwroot/Archivos/Portadas/CuentosInclusosDeNumeradorYLaTierraMedia.webp"
     },
     {
+      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/CuentosInconclusos.jpg",
+      "SourceId": "NetflixLibrosApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "BasePath": "_content/NetflixLibrosApi",
+      "RelativePath": "Archivos/Portadas/CuentosInconclusos.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/Archivos/Portadas/CuentosInconclusos.jpg"
+    },
+    {
       "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/DiarioDeUnLoco.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
@@ -1271,6 +1347,25 @@
       "OriginalItemSpec": "wwwroot/Archivos/Portadas/dracula.jpg"
     },
     {
+      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/Dragones.jpg",
+      "SourceId": "NetflixLibrosApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "BasePath": "_content/NetflixLibrosApi",
+      "RelativePath": "Archivos/Portadas/Dragones.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/Archivos/Portadas/Dragones.jpg"
+    },
+    {
       "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/DragonesDeLaEdentidad.webp",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
@@ -1288,6 +1383,25 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot/Archivos/Portadas/DragonesDeLaEdentidad.webp"
+    },
+    {
+      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/ElCaballeroMuerte.jpg",
+      "SourceId": "NetflixLibrosApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "BasePath": "_content/NetflixLibrosApi",
+      "RelativePath": "Archivos/Portadas/ElCaballeroMuerte.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/Archivos/Portadas/ElCaballeroMuerte.jpg"
     },
     {
       "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/ElCaballeroMuerte.webp",
@@ -1727,6 +1841,25 @@
       "OriginalItemSpec": "wwwroot/Archivos/Portadas/it.jpg"
     },
     {
+      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/Kybalion.jpg",
+      "SourceId": "NetflixLibrosApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "BasePath": "_content/NetflixLibrosApi",
+      "RelativePath": "Archivos/Portadas/Kybalion.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/Archivos/Portadas/Kybalion.jpg"
+    },
+    {
       "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/LaGuerraDeLosEnanos.webp",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
@@ -1765,12 +1898,12 @@
       "OriginalItemSpec": "wwwroot/Archivos/Portadas/LaIslaDelTesoro.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/Lavinia.jpeg",
+      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/Lavinia.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
       "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
       "BasePath": "_content/NetflixLibrosApi",
-      "RelativePath": "Archivos/Portadas/Lavinia.jpeg",
+      "RelativePath": "Archivos/Portadas/Lavinia.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -1781,7 +1914,7 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/Lavinia.jpeg"
+      "OriginalItemSpec": "wwwroot/Archivos/Portadas/Lavinia.jpg"
     },
     {
       "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/matematica_vida.jpg",
@@ -1974,12 +2107,12 @@
       "OriginalItemSpec": "wwwroot/Archivos/Portadas/viaje_centro_tierra.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/Zangetsuki.webp",
+      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/Zangetsuki.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
       "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
       "BasePath": "_content/NetflixLibrosApi",
-      "RelativePath": "Archivos/Portadas/Zangetsuki.webp",
+      "RelativePath": "Archivos/Portadas/Zangetsuki.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -1990,7 +2123,7 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/Zangetsuki.webp"
+      "OriginalItemSpec": "wwwroot/Archivos/Portadas/Zangetsuki.jpg"
     }
   ]
 }

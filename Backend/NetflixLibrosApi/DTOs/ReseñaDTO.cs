@@ -7,6 +7,6 @@ namespace Libribook.DTOs
         public int LibroId { get; set; }
         public string Comentario { get; set; } = string.Empty;
         public int Calificacion { get; set; }
-        public DateTime FechaReseña { get; set; }
+        public DateTime FechaResena { get; set; }
     }
 }

@@ -121,6 +121,10 @@
       "PackagePath": "staticwebassets/Archivos/PDFS/HijaDelDestino.pdf"
     },
     {
+      "Id": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/Kybalion.pdf",
+      "PackagePath": "staticwebassets/Archivos/PDFS/Kybalion.pdf"
+    },
+    {
       "Id": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/LaGuerraDeLosEnanos.pdf",
       "PackagePath": "staticwebassets/Archivos/PDFS/LaGuerraDeLosEnanos.pdf"
     },
@@ -221,8 +225,16 @@
       "PackagePath": "staticwebassets/Archivos/Portadas/AcercaDelAlma.jpeg"
     },
     {
+      "Id": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/AlasDeHierro.jpg",
+      "PackagePath": "staticwebassets/Archivos/Portadas/AlasDeHierro.jpg"
+    },
+    {
       "Id": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/AlasDeHierro.webp",
       "PackagePath": "staticwebassets/Archivos/Portadas/AlasDeHierro.webp"
+    },
+    {
+      "Id": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/AlasDeSangre1.jpg",
+      "PackagePath": "staticwebassets/Archivos/Portadas/AlasDeSangre1.jpg"
     },
     {
       "Id": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/AlasDeSangre1.webp",
@@ -241,12 +253,24 @@
       "PackagePath": "staticwebassets/Archivos/Portadas/CuentosInclusosDeNumeradorYLaTierraMedia.webp"
     },
     {
+      "Id": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/CuentosInconclusos.jpg",
+      "PackagePath": "staticwebassets/Archivos/Portadas/CuentosInconclusos.jpg"
+    },
+    {
       "Id": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/DiarioDeUnLoco.jpg",
       "PackagePath": "staticwebassets/Archivos/Portadas/DiarioDeUnLoco.jpg"
     },
     {
+      "Id": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/Dragones.jpg",
+      "PackagePath": "staticwebassets/Archivos/Portadas/Dragones.jpg"
+    },
+    {
       "Id": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/DragonesDeLaEdentidad.webp",
       "PackagePath": "staticwebassets/Archivos/Portadas/DragonesDeLaEdentidad.webp"
+    },
+    {
+      "Id": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/ElCaballeroMuerte.jpg",
+      "PackagePath": "staticwebassets/Archivos/Portadas/ElCaballeroMuerte.jpg"
     },
     {
       "Id": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/ElCaballeroMuerte.webp",
@@ -321,6 +345,10 @@
       "PackagePath": "staticwebassets/Archivos/Portadas/HijaDelDestino.webp"
     },
     {
+      "Id": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/Kybalion.jpg",
+      "PackagePath": "staticwebassets/Archivos/Portadas/Kybalion.jpg"
+    },
+    {
       "Id": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/LaGuerraDeLosEnanos.webp",
       "PackagePath": "staticwebassets/Archivos/Portadas/LaGuerraDeLosEnanos.webp"
     },
@@ -329,8 +357,8 @@
       "PackagePath": "staticwebassets/Archivos/Portadas/LaIslaDelTesoro.jpg"
     },
     {
-      "Id": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/Lavinia.jpeg",
-      "PackagePath": "staticwebassets/Archivos/Portadas/Lavinia.jpeg"
+      "Id": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/Lavinia.jpg",
+      "PackagePath": "staticwebassets/Archivos/Portadas/Lavinia.jpg"
     },
     {
       "Id": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/Portugueses.jpg",
@@ -341,8 +369,8 @@
       "PackagePath": "staticwebassets/Archivos/Portadas/Shanghái_Inmortal.webp"
     },
     {
-      "Id": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/Zangetsuki.webp",
-      "PackagePath": "staticwebassets/Archivos/Portadas/Zangetsuki.webp"
+      "Id": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/Zangetsuki.jpg",
+      "PackagePath": "staticwebassets/Archivos/Portadas/Zangetsuki.jpg"
     },
     {
       "Id": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/biologia_jovenes.jpg",

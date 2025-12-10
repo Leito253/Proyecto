@@ -73,6 +73,9 @@ INSERT INTO Libros (Titulo, Autor, UrlPortada, UrlPdf, Descripcion, CategoriaId)
 ('Dragones de la Eternidad', 'Margaret Weis Y Tracy Hickman','/Archivos/Portadas/Dragones.jpg','/Archivos/PDFS/DragonesDeLaEternidad.pdf','Historia de amor, magia y poder donde los dragones y la eternidad se entrelazan en una gran aventura.',4),
 ('El Caballero Muerte','Cassandra Clare','/Archivos/Portadas/ElCaballeroMuerte.jpg','/Archivos/PDFS/ElCaballeroMuerte.pdf','En un mundo donde la oscuridad amenaza con consumirlo todo, un caballero solitario se alza para enfrentar su destino y proteger a los inocentes.',4);
 
+INSERT INTO Reseñas (UsuarioId, LibroId, Comentario, Calificacion, FechaReseña)
+VALUES (@UsuarioId, @LibroId, @Comentario, @Calificacion, @FechaReseña);
+SELECT LAST_INSERT_ID();
 
 INSERT INTO Libros (Titulo, Autor, UrlPortada, UrlPdf, Descripcion, CategoriaId) VALUES
 ('Kybalión',' Walker Atkinson','/Archivos/Portadas/Kybalion.jpg','/Archivos/PDFS/Kybalion.pdf','libro de filosofía hermética que resume las enseñanzas de Hermes Trismegisto y expone los siete principios universales.',4);

@@ -17,7 +17,7 @@ export default function LibroDetalle() {
       .then((res) => res.json())
       .then((data) => setLibro(data))
       .catch((err) => console.error(err));
-  }, [id]);
+  }, [id]);nuevoComentario
 
   useEffect(() => {
     fetch(`http://localhost:5072/api/reseñas/libro/${id}`)
@@ -46,8 +46,8 @@ export default function LibroDetalle() {
       body: JSON.stringify({
         libroId: parseInt(id),
         usuarioId: usuario.id,
-        contenido: nuevoComentario,
-        puntuacion: nuevaPuntuacion,
+        comentario: nuevoComentario,
+        calificacion: nuevaPuntuacion,
       }),
     })
       .then((res) => res.json())
@@ -107,12 +107,12 @@ export default function LibroDetalle() {
         <p>No hay reseñas aún.</p>
       ) : (
         reseñas.map((r) => (
-          <div key={r.id} className="reseña">
-            <p><strong>Usuario ID:</strong> {r.usuarioId}</p>
-            <p>{r.comentario}</p>
-            <p><strong>Puntuación:</strong> {r.puntuacion}/5</p>
-            <hr />
-          </div>
+         <div key={r.id} className="reseña">
+        <p><strong>Usuario ID:</strong> {r.usuarioId}</p>
+        <p>{r.comentario}</p>
+        <p><strong>Puntuación:</strong> {r.calificacion}/5</p>
+        <hr />
+  </div>
         ))
       )}
     </div>

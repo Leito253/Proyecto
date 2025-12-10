@@ -21,19 +21,24 @@ namespace Libribook.Services
             using var conn = new MySqlConnection(_connectionString);
             conn.Open();
 
-            var cmd = new MySqlCommand(@"
-                INSERT INTO Reseñas (UsuarioId, LibroId, Comentario, Calificacion, FechaReseña)
+            // Insertando la reseña (escapando identificadores con backticks por si contienen acentos)
+            var insertCmd = new MySqlCommand(@"
+                INSERT INTO `Reseñas` (`UsuarioId`, `LibroId`, `Comentario`, `Calificacion`, `FechaReseña`)
                 VALUES (@UsuarioId, @LibroId, @Comentario, @Calificacion, @FechaReseña);
-                SELECT LAST_INSERT_ID();
             ", conn);
 
-            cmd.Parameters.AddWithValue("@UsuarioId", reseña.UsuarioId);
-            cmd.Parameters.AddWithValue("@LibroId", reseña.LibroId);
-            cmd.Parameters.AddWithValue("@Comentario", reseña.Comentario);
-            cmd.Parameters.AddWithValue("@Calificacion", reseña.Calificacion);
-            cmd.Parameters.AddWithValue("@FechaReseña", reseña.FechaReseña);
+            insertCmd.Parameters.AddWithValue("@UsuarioId", reseña.UsuarioId);
+            insertCmd.Parameters.AddWithValue("@LibroId", reseña.LibroId);
+            insertCmd.Parameters.AddWithValue("@Comentario", reseña.Comentario);
+            insertCmd.Parameters.AddWithValue("@Calificacion", reseña.Calificacion);
+            insertCmd.Parameters.AddWithValue("@FechaReseña", reseña.FechaReseña);
 
-            reseña.Id = Convert.ToInt32(cmd.ExecuteScalar());
+            // Ejecuta el INSERT
+            insertCmd.ExecuteNonQuery();
+
+            // Recupera el id generado por la última inserción en esta conexión
+            using var idCmd = new MySqlCommand("SELECT LAST_INSERT_ID()", conn);
+            reseña.Id = Convert.ToInt32(idCmd.ExecuteScalar());
 
             return ReseñaMapper.ToDTO(reseña);
         }
