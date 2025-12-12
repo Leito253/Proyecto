@@ -6670,19 +6670,19 @@
     ]
   },
   "packageFolders": {
-    "/home/et12alumno/.nuget/packages/": {}
+    "C:\\Users\\enzol\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/NetflixLibrosApi.csproj",
+      "projectUniqueName": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\NetflixLibrosApi.csproj",
       "projectName": "NetflixLibrosApi",
-      "projectPath": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/NetflixLibrosApi.csproj",
-      "packagesPath": "/home/et12alumno/.nuget/packages/",
-      "outputPath": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/obj/",
+      "projectPath": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\NetflixLibrosApi.csproj",
+      "packagesPath": "C:\\Users\\enzol\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "/home/et12alumno/.nuget/NuGet/NuGet.Config"
+        "C:\\Users\\enzol\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net8.0"
@@ -6700,6 +6700,11 @@
         "warnAsError": [
           "NU1605"
         ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
       }
     },
     "frameworks": {
@@ -6768,7 +6773,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.115/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.416/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

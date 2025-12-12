@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "xF0nAeUDs9yhtuLjMm00XOZ66PL6amDPlesDWZJ6oQo=",
+  "Hash": "DXiqDSg+ef22N8X+ALVHzF4BzyPdQAahmpSCwDXeChw=",
   "Source": "NetflixLibrosApi",
   "BasePath": "_content/NetflixLibrosApi",
   "Mode": "Default",
@@ -8,19 +8,19 @@
   "ReferencedProjectsConfiguration": [],
   "DiscoveryPatterns": [
     {
-      "Name": "NetflixLibrosApi/wwwroot",
+      "Name": "NetflixLibrosApi\\wwwroot",
       "Source": "NetflixLibrosApi",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "Pattern": "**"
     }
   ],
   "Assets": [
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/.pdf",
       "AssetKind": "All",
@@ -33,13 +33,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/1984.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\1984.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/1984.pdf",
       "AssetKind": "All",
@@ -52,13 +52,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/1984.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\1984.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/20MilLeguasDeViajeSubmarino.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\20MilLeguasDeViajeSubmarino.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/20MilLeguasDeViajeSubmarino.pdf",
       "AssetKind": "All",
@@ -71,13 +71,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/20MilLeguasDeViajeSubmarino.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\20MilLeguasDeViajeSubmarino.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/AcercaDelAlma.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\AcercaDelAlma.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/AcercaDelAlma.pdf",
       "AssetKind": "All",
@@ -90,13 +90,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/AcercaDelAlma.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\AcercaDelAlma.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/AlasDeHierro.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\AlasDeHierro.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/AlasDeHierro.pdf",
       "AssetKind": "All",
@@ -109,13 +109,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/AlasDeHierro.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\AlasDeHierro.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/AlasDeSangre.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\AlasDeSangre.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/AlasDeSangre.pdf",
       "AssetKind": "All",
@@ -128,13 +128,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/AlasDeSangre.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\AlasDeSangre.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/AliciaEnElPaísDeLasMaravillas.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\AliciaEnElPaísDeLasMaravillas.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/AliciaEnElPaísDeLasMaravillas.pdf",
       "AssetKind": "All",
@@ -147,13 +147,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/AliciaEnElPaísDeLasMaravillas.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\AliciaEnElPaísDeLasMaravillas.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/biologia_jovenes.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\biologia_jovenes.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/biologia_jovenes.pdf",
       "AssetKind": "All",
@@ -166,13 +166,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/biologia_jovenes.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\biologia_jovenes.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/breve_historia_tiempo.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\breve_historia_tiempo.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/breve_historia_tiempo.pdf",
       "AssetKind": "All",
@@ -185,13 +185,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/breve_historia_tiempo.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\breve_historia_tiempo.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/cerebro_autista.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\cerebro_autista.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/cerebro_autista.pdf",
       "AssetKind": "All",
@@ -204,13 +204,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/cerebro_autista.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\cerebro_autista.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/CienAñosDeSoledad.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\CienAñosDeSoledad.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/CienAñosDeSoledad.pdf",
       "AssetKind": "All",
@@ -223,13 +223,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/CienAñosDeSoledad.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\CienAñosDeSoledad.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/CuentosInclusos.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\CuentosInclusos.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/CuentosInclusos.pdf",
       "AssetKind": "All",
@@ -242,13 +242,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/CuentosInclusos.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\CuentosInclusos.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/DiarioLoco.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\DiarioLoco.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/DiarioLoco.pdf",
       "AssetKind": "All",
@@ -261,13 +261,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/DiarioLoco.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\DiarioLoco.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/dracula.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\dracula.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/dracula.pdf",
       "AssetKind": "All",
@@ -280,13 +280,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/dracula.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\dracula.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/DragonesDeLaEternidad.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\DragonesDeLaEternidad.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/DragonesDeLaEternidad.pdf",
       "AssetKind": "All",
@@ -299,13 +299,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/DragonesDeLaEternidad.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\DragonesDeLaEternidad.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/ElCaballeroMuerte.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\ElCaballeroMuerte.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/ElCaballeroMuerte.pdf",
       "AssetKind": "All",
@@ -318,13 +318,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/ElCaballeroMuerte.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\ElCaballeroMuerte.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/ElExtrañoCasodelDrJekyllyMrHyde.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\ElExtrañoCasodelDrJekyllyMrHyde.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/ElExtrañoCasodelDrJekyllyMrHyde.pdf",
       "AssetKind": "All",
@@ -337,13 +337,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/ElExtrañoCasodelDrJekyllyMrHyde.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\ElExtrañoCasodelDrJekyllyMrHyde.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/ElHobbit.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\ElHobbit.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/ElHobbit.pdf",
       "AssetKind": "All",
@@ -356,13 +356,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/ElHobbit.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\ElHobbit.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/ElLibroDeLosCuentosPerdidos1.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\ElLibroDeLosCuentosPerdidos1.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/ElLibroDeLosCuentosPerdidos1.pdf",
       "AssetKind": "All",
@@ -375,13 +375,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/ElLibroDeLosCuentosPerdidos1.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\ElLibroDeLosCuentosPerdidos1.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/ElLibroDeLosCuentosPerdidos2.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\ElLibroDeLosCuentosPerdidos2.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/ElLibroDeLosCuentosPerdidos2.pdf",
       "AssetKind": "All",
@@ -394,13 +394,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/ElLibroDeLosCuentosPerdidos2.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\ElLibroDeLosCuentosPerdidos2.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/ElPrincipito.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\ElPrincipito.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/ElPrincipito.pdf",
       "AssetKind": "All",
@@ -413,13 +413,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/ElPrincipito.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\ElPrincipito.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/ElRetornoDeLosDragones.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\ElRetornoDeLosDragones.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/ElRetornoDeLosDragones.pdf",
       "AssetKind": "All",
@@ -432,13 +432,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/ElRetornoDeLosDragones.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\ElRetornoDeLosDragones.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/ElRumorDeLosHuesos.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\ElRumorDeLosHuesos.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/ElRumorDeLosHuesos.pdf",
       "AssetKind": "All",
@@ -451,13 +451,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/ElRumorDeLosHuesos.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\ElRumorDeLosHuesos.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/ElTemploDeIstar.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\ElTemploDeIstar.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/ElTemploDeIstar.pdf",
       "AssetKind": "All",
@@ -470,13 +470,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/ElTemploDeIstar.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\ElTemploDeIstar.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/ElUmbralDelPoder.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\ElUmbralDelPoder.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/ElUmbralDelPoder.pdf",
       "AssetKind": "All",
@@ -489,13 +489,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/ElUmbralDelPoder.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\ElUmbralDelPoder.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/eragon.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\eragon.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/eragon.pdf",
       "AssetKind": "All",
@@ -508,13 +508,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/eragon.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\eragon.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/frankenstein.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\frankenstein.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/frankenstein.pdf",
       "AssetKind": "All",
@@ -527,13 +527,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/frankenstein.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\frankenstein.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/Fundación.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\Fundación.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/Fundación.pdf",
       "AssetKind": "All",
@@ -546,13 +546,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/Fundación.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\Fundación.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/HarryPotteryElCalizDeFuego.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\HarryPotteryElCalizDeFuego.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/HarryPotteryElCalizDeFuego.pdf",
       "AssetKind": "All",
@@ -565,13 +565,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/HarryPotteryElCalizDeFuego.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\HarryPotteryElCalizDeFuego.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/HarryPotteryElMisterioDelPrincipe.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\HarryPotteryElMisterioDelPrincipe.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/HarryPotteryElMisterioDelPrincipe.pdf",
       "AssetKind": "All",
@@ -584,13 +584,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/HarryPotteryElMisterioDelPrincipe.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\HarryPotteryElMisterioDelPrincipe.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/HarryPotteryElPrisioneroDeAzkaban.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\HarryPotteryElPrisioneroDeAzkaban.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/HarryPotteryElPrisioneroDeAzkaban.pdf",
       "AssetKind": "All",
@@ -603,13 +603,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/HarryPotteryElPrisioneroDeAzkaban.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\HarryPotteryElPrisioneroDeAzkaban.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/HarryPotteryLaCamaraSecreta.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\HarryPotteryLaCamaraSecreta.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/HarryPotteryLaCamaraSecreta.pdf",
       "AssetKind": "All",
@@ -622,13 +622,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/HarryPotteryLaCamaraSecreta.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\HarryPotteryLaCamaraSecreta.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/HarryPotteryLaOrdenDelFenix.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\HarryPotteryLaOrdenDelFenix.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/HarryPotteryLaOrdenDelFenix.pdf",
       "AssetKind": "All",
@@ -641,13 +641,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/HarryPotteryLaOrdenDelFenix.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\HarryPotteryLaOrdenDelFenix.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/HarryPotterylaPiedraFilosofal.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\HarryPotterylaPiedraFilosofal.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/HarryPotterylaPiedraFilosofal.pdf",
       "AssetKind": "All",
@@ -660,13 +660,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/HarryPotterylaPiedraFilosofal.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\HarryPotterylaPiedraFilosofal.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/HarryPotteryLasReliquiasDeLaMuerte.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\HarryPotteryLasReliquiasDeLaMuerte.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/HarryPotteryLasReliquiasDeLaMuerte.pdf",
       "AssetKind": "All",
@@ -679,13 +679,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/HarryPotteryLasReliquiasDeLaMuerte.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\HarryPotteryLasReliquiasDeLaMuerte.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/HijaDelDestino.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\HijaDelDestino.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/HijaDelDestino.pdf",
       "AssetKind": "All",
@@ -698,13 +698,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/HijaDelDestino.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\HijaDelDestino.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/historia_interminable.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\historia_interminable.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/historia_interminable.pdf",
       "AssetKind": "All",
@@ -717,13 +717,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/historia_interminable.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\historia_interminable.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/it.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\it.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/it.pdf",
       "AssetKind": "All",
@@ -736,13 +736,32 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/it.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\it.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/LaGuerraDeLosEnanos.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\Kybalion.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
+      "BasePath": "_content/NetflixLibrosApi",
+      "RelativePath": "Archivos/PDFS/Kybalion.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\Kybalion.pdf"
+    },
+    {
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\LaGuerraDeLosEnanos.pdf",
+      "SourceId": "NetflixLibrosApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/LaGuerraDeLosEnanos.pdf",
       "AssetKind": "All",
@@ -755,13 +774,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/LaGuerraDeLosEnanos.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\LaGuerraDeLosEnanos.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/LaIslaDelTesoro.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\LaIslaDelTesoro.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/LaIslaDelTesoro.pdf",
       "AssetKind": "All",
@@ -774,13 +793,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/LaIslaDelTesoro.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\LaIslaDelTesoro.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/Lavinia.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\Lavinia.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/Lavinia.pdf",
       "AssetKind": "All",
@@ -793,13 +812,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/Lavinia.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\Lavinia.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/matematica_vida.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\matematica_vida.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/matematica_vida.pdf",
       "AssetKind": "All",
@@ -812,13 +831,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/matematica_vida.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\matematica_vida.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/moby_dick.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\moby_dick.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/moby_dick.pdf",
       "AssetKind": "All",
@@ -831,13 +850,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/moby_dick.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\moby_dick.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/nombre_rosa.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\nombre_rosa.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/nombre_rosa.pdf",
       "AssetKind": "All",
@@ -850,13 +869,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/nombre_rosa.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\nombre_rosa.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/orient_express.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\orient_express.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/orient_express.pdf",
       "AssetKind": "All",
@@ -869,13 +888,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/orient_express.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\orient_express.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/resplandor.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\resplandor.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/resplandor.pdf",
       "AssetKind": "All",
@@ -888,13 +907,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/resplandor.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\resplandor.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/senor_anillos1.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\senor_anillos1.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/senor_anillos1.pdf",
       "AssetKind": "All",
@@ -907,13 +926,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/senor_anillos1.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\senor_anillos1.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/Shanghái_Inmortal.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\Shanghái_Inmortal.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/Shanghái_Inmortal.pdf",
       "AssetKind": "All",
@@ -926,13 +945,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/Shanghái_Inmortal.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\Shanghái_Inmortal.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/tres_mosqueteros.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\tres_mosqueteros.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/tres_mosqueteros.pdf",
       "AssetKind": "All",
@@ -945,13 +964,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/tres_mosqueteros.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\tres_mosqueteros.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/TresPortuguesesBajoUnParaguas.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\TresPortuguesesBajoUnParaguas.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/TresPortuguesesBajoUnParaguas.pdf",
       "AssetKind": "All",
@@ -964,13 +983,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/TresPortuguesesBajoUnParaguas.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\TresPortuguesesBajoUnParaguas.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/viaje_centro_tierra.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\viaje_centro_tierra.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/viaje_centro_tierra.pdf",
       "AssetKind": "All",
@@ -983,13 +1002,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/viaje_centro_tierra.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\viaje_centro_tierra.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/PDFS/Zangetsuki.pdf",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\PDFS\\Zangetsuki.pdf",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/PDFS/Zangetsuki.pdf",
       "AssetKind": "All",
@@ -1002,13 +1021,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/PDFS/Zangetsuki.pdf"
+      "OriginalItemSpec": "wwwroot\\Archivos\\PDFS\\Zangetsuki.pdf"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/1984.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\1984.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/1984.jpg",
       "AssetKind": "All",
@@ -1021,13 +1040,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/1984.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\1984.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/20mil.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\20mil.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/20mil.jpg",
       "AssetKind": "All",
@@ -1040,13 +1059,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/20mil.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\20mil.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/AcercaDelAlma.jpeg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\AcercaDelAlma.jpeg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/AcercaDelAlma.jpeg",
       "AssetKind": "All",
@@ -1059,13 +1078,32 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/AcercaDelAlma.jpeg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\AcercaDelAlma.jpeg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/AlasDeHierro.webp",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\AlasDeHierro.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
+      "BasePath": "_content/NetflixLibrosApi",
+      "RelativePath": "Archivos/Portadas/AlasDeHierro.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\AlasDeHierro.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\AlasDeHierro.webp",
+      "SourceId": "NetflixLibrosApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/AlasDeHierro.webp",
       "AssetKind": "All",
@@ -1078,13 +1116,32 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/AlasDeHierro.webp"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\AlasDeHierro.webp"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/AlasDeSangre1.webp",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\AlasDeSangre1.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
+      "BasePath": "_content/NetflixLibrosApi",
+      "RelativePath": "Archivos/Portadas/AlasDeSangre1.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\AlasDeSangre1.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\AlasDeSangre1.webp",
+      "SourceId": "NetflixLibrosApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/AlasDeSangre1.webp",
       "AssetKind": "All",
@@ -1097,13 +1154,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/AlasDeSangre1.webp"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\AlasDeSangre1.webp"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/AliciaEnElPaisDeLasMaravillas.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\AliciaEnElPaisDeLasMaravillas.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/AliciaEnElPaisDeLasMaravillas.jpg",
       "AssetKind": "All",
@@ -1116,13 +1173,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/AliciaEnElPaisDeLasMaravillas.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\AliciaEnElPaisDeLasMaravillas.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/biologia_jovenes.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\biologia_jovenes.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/biologia_jovenes.jpg",
       "AssetKind": "All",
@@ -1135,13 +1192,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/biologia_jovenes.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\biologia_jovenes.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/breve_historia_tiempo.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\breve_historia_tiempo.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/breve_historia_tiempo.jpg",
       "AssetKind": "All",
@@ -1154,13 +1211,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/breve_historia_tiempo.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\breve_historia_tiempo.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/cerebro_autista.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\cerebro_autista.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/cerebro_autista.jpg",
       "AssetKind": "All",
@@ -1173,13 +1230,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/cerebro_autista.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\cerebro_autista.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/chica_tren.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\chica_tren.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/chica_tren.jpg",
       "AssetKind": "All",
@@ -1192,13 +1249,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/chica_tren.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\chica_tren.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/CienAñosDeSoledad.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\CienAñosDeSoledad.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/CienAñosDeSoledad.jpg",
       "AssetKind": "All",
@@ -1211,13 +1268,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/CienAñosDeSoledad.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\CienAñosDeSoledad.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/CuentosInclusosDeNumeradorYLaTierraMedia.webp",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\CuentosInclusosDeNumeradorYLaTierraMedia.webp",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/CuentosInclusosDeNumeradorYLaTierraMedia.webp",
       "AssetKind": "All",
@@ -1230,13 +1287,32 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/CuentosInclusosDeNumeradorYLaTierraMedia.webp"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\CuentosInclusosDeNumeradorYLaTierraMedia.webp"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/DiarioDeUnLoco.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\CuentosInconclusos.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
+      "BasePath": "_content/NetflixLibrosApi",
+      "RelativePath": "Archivos/Portadas/CuentosInconclusos.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\CuentosInconclusos.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\DiarioDeUnLoco.jpg",
+      "SourceId": "NetflixLibrosApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/DiarioDeUnLoco.jpg",
       "AssetKind": "All",
@@ -1249,13 +1325,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/DiarioDeUnLoco.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\DiarioDeUnLoco.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/dracula.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\dracula.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/dracula.jpg",
       "AssetKind": "All",
@@ -1268,13 +1344,32 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/dracula.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\dracula.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/DragonesDeLaEdentidad.webp",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\Dragones.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
+      "BasePath": "_content/NetflixLibrosApi",
+      "RelativePath": "Archivos/Portadas/Dragones.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\Dragones.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\DragonesDeLaEdentidad.webp",
+      "SourceId": "NetflixLibrosApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/DragonesDeLaEdentidad.webp",
       "AssetKind": "All",
@@ -1287,13 +1382,32 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/DragonesDeLaEdentidad.webp"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\DragonesDeLaEdentidad.webp"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/ElCaballeroMuerte.webp",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\ElCaballeroMuerte.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
+      "BasePath": "_content/NetflixLibrosApi",
+      "RelativePath": "Archivos/Portadas/ElCaballeroMuerte.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\ElCaballeroMuerte.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\ElCaballeroMuerte.webp",
+      "SourceId": "NetflixLibrosApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/ElCaballeroMuerte.webp",
       "AssetKind": "All",
@@ -1306,13 +1420,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/ElCaballeroMuerte.webp"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\ElCaballeroMuerte.webp"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/ElExtrañoCaso.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\ElExtrañoCaso.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/ElExtrañoCaso.jpg",
       "AssetKind": "All",
@@ -1325,13 +1439,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/ElExtrañoCaso.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\ElExtrañoCaso.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/ElHobbit.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\ElHobbit.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/ElHobbit.jpg",
       "AssetKind": "All",
@@ -1344,13 +1458,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/ElHobbit.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\ElHobbit.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/ElHumorDeLosHuesos.webp",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\ElHumorDeLosHuesos.webp",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/ElHumorDeLosHuesos.webp",
       "AssetKind": "All",
@@ -1363,13 +1477,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/ElHumorDeLosHuesos.webp"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\ElHumorDeLosHuesos.webp"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/ElLibroDeLosCuentosPerdidos1.webp",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\ElLibroDeLosCuentosPerdidos1.webp",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/ElLibroDeLosCuentosPerdidos1.webp",
       "AssetKind": "All",
@@ -1382,13 +1496,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/ElLibroDeLosCuentosPerdidos1.webp"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\ElLibroDeLosCuentosPerdidos1.webp"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/ElLIbroDeLosCuentosPerdidos2.webp",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\ElLIbroDeLosCuentosPerdidos2.webp",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/ElLIbroDeLosCuentosPerdidos2.webp",
       "AssetKind": "All",
@@ -1401,13 +1515,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/ElLIbroDeLosCuentosPerdidos2.webp"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\ElLIbroDeLosCuentosPerdidos2.webp"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/ElPrincipito.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\ElPrincipito.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/ElPrincipito.jpg",
       "AssetKind": "All",
@@ -1420,13 +1534,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/ElPrincipito.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\ElPrincipito.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/ElRetornoDeLosDragones.webp",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\ElRetornoDeLosDragones.webp",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/ElRetornoDeLosDragones.webp",
       "AssetKind": "All",
@@ -1439,13 +1553,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/ElRetornoDeLosDragones.webp"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\ElRetornoDeLosDragones.webp"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/ElTemploDeIstar.webp",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\ElTemploDeIstar.webp",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/ElTemploDeIstar.webp",
       "AssetKind": "All",
@@ -1458,13 +1572,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/ElTemploDeIstar.webp"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\ElTemploDeIstar.webp"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/ElUmbralDelPoder.webp",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\ElUmbralDelPoder.webp",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/ElUmbralDelPoder.webp",
       "AssetKind": "All",
@@ -1477,13 +1591,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/ElUmbralDelPoder.webp"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\ElUmbralDelPoder.webp"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/eragon.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\eragon.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/eragon.jpg",
       "AssetKind": "All",
@@ -1496,13 +1610,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/eragon.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\eragon.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/frankenstein.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\frankenstein.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/frankenstein.jpg",
       "AssetKind": "All",
@@ -1515,13 +1629,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/frankenstein.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\frankenstein.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/Fundacion.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\Fundacion.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/Fundacion.jpg",
       "AssetKind": "All",
@@ -1534,13 +1648,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/Fundacion.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\Fundacion.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/harry-potter-y-la-orden-del-fenix.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\harry-potter-y-la-orden-del-fenix.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/harry-potter-y-la-orden-del-fenix.jpg",
       "AssetKind": "All",
@@ -1553,13 +1667,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/harry-potter-y-la-orden-del-fenix.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\harry-potter-y-la-orden-del-fenix.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/HarryPotteryElCalizDeFuego.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\HarryPotteryElCalizDeFuego.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/HarryPotteryElCalizDeFuego.jpg",
       "AssetKind": "All",
@@ -1572,13 +1686,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/HarryPotteryElCalizDeFuego.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\HarryPotteryElCalizDeFuego.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/HarryPotteryElMisterioDelPrincipe.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\HarryPotteryElMisterioDelPrincipe.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/HarryPotteryElMisterioDelPrincipe.jpg",
       "AssetKind": "All",
@@ -1591,13 +1705,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/HarryPotteryElMisterioDelPrincipe.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\HarryPotteryElMisterioDelPrincipe.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/HarryPotterYelPrisioneroDeAzkaban.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\HarryPotterYelPrisioneroDeAzkaban.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/HarryPotterYelPrisioneroDeAzkaban.jpg",
       "AssetKind": "All",
@@ -1610,13 +1724,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/HarryPotterYelPrisioneroDeAzkaban.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\HarryPotterYelPrisioneroDeAzkaban.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/HarryPotteryLaCamaraSecreta.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\HarryPotteryLaCamaraSecreta.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/HarryPotteryLaCamaraSecreta.jpg",
       "AssetKind": "All",
@@ -1629,13 +1743,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/HarryPotteryLaCamaraSecreta.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\HarryPotteryLaCamaraSecreta.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/HarryPotteryLaPiedraFilosofal.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\HarryPotteryLaPiedraFilosofal.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/HarryPotteryLaPiedraFilosofal.jpg",
       "AssetKind": "All",
@@ -1648,13 +1762,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/HarryPotteryLaPiedraFilosofal.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\HarryPotteryLaPiedraFilosofal.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/HarryPotteryLasReliquiasDeLaMuerte.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\HarryPotteryLasReliquiasDeLaMuerte.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/HarryPotteryLasReliquiasDeLaMuerte.jpg",
       "AssetKind": "All",
@@ -1667,13 +1781,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/HarryPotteryLasReliquiasDeLaMuerte.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\HarryPotteryLasReliquiasDeLaMuerte.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/HijaDelDestino.webp",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\HijaDelDestino.webp",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/HijaDelDestino.webp",
       "AssetKind": "All",
@@ -1686,13 +1800,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/HijaDelDestino.webp"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\HijaDelDestino.webp"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/historia_interminable.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\historia_interminable.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/historia_interminable.jpg",
       "AssetKind": "All",
@@ -1705,13 +1819,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/historia_interminable.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\historia_interminable.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/it.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\it.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/it.jpg",
       "AssetKind": "All",
@@ -1724,13 +1838,32 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/it.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\it.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/LaGuerraDeLosEnanos.webp",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\Kybalion.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
+      "BasePath": "_content/NetflixLibrosApi",
+      "RelativePath": "Archivos/Portadas/Kybalion.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\Kybalion.jpg"
+    },
+    {
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\LaGuerraDeLosEnanos.webp",
+      "SourceId": "NetflixLibrosApi",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/LaGuerraDeLosEnanos.webp",
       "AssetKind": "All",
@@ -1743,13 +1876,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/LaGuerraDeLosEnanos.webp"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\LaGuerraDeLosEnanos.webp"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/LaIslaDelTesoro.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\LaIslaDelTesoro.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/LaIslaDelTesoro.jpg",
       "AssetKind": "All",
@@ -1762,15 +1895,15 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/LaIslaDelTesoro.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\LaIslaDelTesoro.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/Lavinia.jpeg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\Lavinia.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
-      "RelativePath": "Archivos/Portadas/Lavinia.jpeg",
+      "RelativePath": "Archivos/Portadas/Lavinia.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -1781,13 +1914,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/Lavinia.jpeg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\Lavinia.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/matematica_vida.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\matematica_vida.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/matematica_vida.jpg",
       "AssetKind": "All",
@@ -1800,13 +1933,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/matematica_vida.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\matematica_vida.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/moby_dick.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\moby_dick.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/moby_dick.jpg",
       "AssetKind": "All",
@@ -1819,13 +1952,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/moby_dick.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\moby_dick.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/nombre_rosa.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\nombre_rosa.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/nombre_rosa.jpg",
       "AssetKind": "All",
@@ -1838,13 +1971,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/nombre_rosa.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\nombre_rosa.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/orient_express.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\orient_express.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/orient_express.jpg",
       "AssetKind": "All",
@@ -1857,13 +1990,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/orient_express.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\orient_express.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/Portugueses.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\Portugueses.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/Portugueses.jpg",
       "AssetKind": "All",
@@ -1876,13 +2009,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/Portugueses.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\Portugueses.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/resplandor.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\resplandor.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/resplandor.jpg",
       "AssetKind": "All",
@@ -1895,13 +2028,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/resplandor.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\resplandor.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/senor_anillos1.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\senor_anillos1.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/senor_anillos1.jpg",
       "AssetKind": "All",
@@ -1914,13 +2047,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/senor_anillos1.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\senor_anillos1.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/Shanghái_Inmortal.webp",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\Shanghái_Inmortal.webp",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/Shanghái_Inmortal.webp",
       "AssetKind": "All",
@@ -1933,13 +2066,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/Shanghái_Inmortal.webp"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\Shanghái_Inmortal.webp"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/tres_mosqueteros.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\tres_mosqueteros.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/tres_mosqueteros.jpg",
       "AssetKind": "All",
@@ -1952,13 +2085,13 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/tres_mosqueteros.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\tres_mosqueteros.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/viaje_centro_tierra.jpg",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\viaje_centro_tierra.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
       "RelativePath": "Archivos/Portadas/viaje_centro_tierra.jpg",
       "AssetKind": "All",
@@ -1971,15 +2104,15 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/viaje_centro_tierra.jpg"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\viaje_centro_tierra.jpg"
     },
     {
-      "Identity": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/Archivos/Portadas/Zangetsuki.webp",
+      "Identity": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\Archivos\\Portadas\\Zangetsuki.jpg",
       "SourceId": "NetflixLibrosApi",
       "SourceType": "Discovered",
-      "ContentRoot": "/home/et12alumno/Escritorio/Proyecto/Backend/NetflixLibrosApi/wwwroot/",
+      "ContentRoot": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\wwwroot\\",
       "BasePath": "_content/NetflixLibrosApi",
-      "RelativePath": "Archivos/Portadas/Zangetsuki.webp",
+      "RelativePath": "Archivos/Portadas/Zangetsuki.jpg",
       "AssetKind": "All",
       "AssetMode": "All",
       "AssetRole": "Primary",
@@ -1990,7 +2123,7 @@
       "AssetTraitValue": "",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot/Archivos/Portadas/Zangetsuki.webp"
+      "OriginalItemSpec": "wwwroot\\Archivos\\Portadas\\Zangetsuki.jpg"
     }
   ]
 }

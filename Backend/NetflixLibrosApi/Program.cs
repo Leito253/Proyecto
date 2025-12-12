@@ -12,6 +12,9 @@ builder.Services.AddDbContext<NetflixLibrosContext>(options =>
 );
 
 builder.Services.AddControllers();
+builder.Services.AddSingleton<ReseñaService>(sp =>
+    new ReseñaService(builder.Configuration.GetConnectionString("DefaultConnection"))
+);
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 

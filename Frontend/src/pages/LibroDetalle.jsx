@@ -46,8 +46,8 @@ export default function LibroDetalle() {
       body: JSON.stringify({
         libroId: parseInt(id),
         usuarioId: usuario.id,
-        contenido: nuevoComentario,
-        puntuacion: nuevaPuntuacion,
+        comentario: nuevoComentario,
+        calificacion: nuevaPuntuacion,
       }),
     })
       .then((res) => res.json())
@@ -108,11 +108,11 @@ export default function LibroDetalle() {
       ) : (
         reseñas.map((r) => (
           <div key={r.id} className="reseña">
-            <p><strong>Usuario ID:</strong> {r.usuarioId}</p>
-            <p>{r.comentario}</p>
-            <p><strong>Puntuación:</strong> {r.puntuacion}/5</p>
-            <hr />
-          </div>
+              <p><strong>Usuario ID:</strong> {r.usuarioId}</p>
+              <p>{r.comentario}</p>
+              <p><strong>Puntuación:</strong> {r.calificacion}/5</p>
+              <hr />
+            </div>
         ))
       )}
     </div>
