@@ -6,9 +6,11 @@ import Categorias from "./pages/Categorias";
 import Buscar from "./pages/Buscar";
 import CuentaPage from "./pages/CuentaPage";
 import Login from "./pages/LoginPage";
+import RegistroPage from "./pages/RegistroPage";
 import Navbar from "./components/Navbar";
 import SobreNosotros from "./pages/SobreNosotros";
 import './Styles/App.css';
+import AdminPanel from "./pages/AdminPanel";
 
 function App() {
   const usuario = JSON.parse(localStorage.getItem("usuario") || "null");
@@ -19,6 +21,8 @@ function App() {
       <Routes>
         <Route path="/" element={usuario ? <PaginaPrincipal /> : <Navigate to="/login" />} />
         <Route path="/login" element={<Login />} />
+        <Route path="/registro" element={<RegistroPage />} />
+        <Route path="/admin" element={usuario && usuario.Rol === 'Admin' ? <AdminPanel /> : <Navigate to="/login" />} />
         <Route path="/libro/:id" element={usuario ? <LibroDetalle /> : <Navigate to="/login" />} />
         <Route path="/categoria" element={usuario ? <Categorias /> : <Navigate to="/login" />} />
         <Route path="/sobre-nosotros" element={<SobreNosotros />} />

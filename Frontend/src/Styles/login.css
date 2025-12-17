@@ -32,6 +32,28 @@
     box-shadow: 0 0 20px rgba(229, 9, 20, 0.5);
 }
 
+.login-box {
+    width: 100%;
+    max-width: 480px;
+    padding: 24px;
+    border-radius: 14px;
+    background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    box-shadow: 0 8px 30px rgba(0,0,0,0.6);
+    backdrop-filter: blur(6px);
+    text-align: center;
+}
+
+.login-box h1 {
+    margin: 0 0 16px 0;
+    font-size: 2rem;
+    color: #e50914;
+}
+
+.mensaje-error {
+    color: #ffb3b3;
+    margin-top: 8px;
+}
+
 .login-form input {
     padding: 0.8rem 1rem;
     border: none;
@@ -58,6 +80,10 @@
 
 .login-form button:hover {
     background-color: #b00710;
+}
+
+.login-form a {
+    color: #e50914;
 }
 
 .divider {

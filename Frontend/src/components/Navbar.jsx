@@ -70,6 +70,9 @@ export default function Navbar() {
         <Link to="/contacto" onClick={toggleMenu}>Contacto</Link>
 
         {usuario && <Link to="/cuenta" onClick={toggleMenu}>Mi Cuenta</Link>}
+        {usuario && usuario.Rol === 'Admin' && (
+          <Link to="/admin" onClick={toggleMenu}>Panel Admin</Link>
+        )}
       </div>
 
       {menuOpen && <div className="overlay" onClick={toggleMenu}></div>}

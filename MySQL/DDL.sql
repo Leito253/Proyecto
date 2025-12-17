@@ -7,9 +7,10 @@ USE NetflixLibrosBD;
 CREATE TABLE Usuarios (
     Id INT AUTO_INCREMENT PRIMARY KEY,
     Nombre VARCHAR(100) NOT NULL,
+    Apellido VARCHAR(100) DEFAULT '',
     Usuario VARCHAR(50) NOT NULL UNIQUE,
     Email VARCHAR(100) NOT NULL UNIQUE,
-    Contraseña VARCHAR(255) NOT NULL,
+    PasswordHash VARCHAR(255) DEFAULT '',
     Rol ENUM('Usuario','Admin') DEFAULT 'Usuario',
     FechaRegistro DATETIME DEFAULT NOW(),
     Activo TINYINT(1) DEFAULT 1

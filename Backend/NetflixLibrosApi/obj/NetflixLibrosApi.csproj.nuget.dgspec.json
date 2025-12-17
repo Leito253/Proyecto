@@ -1,20 +1,20 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\NetflixLibrosApi.csproj": {}
+    "C:\\Users\\celes\\OneDrive\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\NetflixLibrosApi.csproj": {}
   },
   "projects": {
-    "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\NetflixLibrosApi.csproj": {
+    "C:\\Users\\celes\\OneDrive\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\NetflixLibrosApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\NetflixLibrosApi.csproj",
+        "projectUniqueName": "C:\\Users\\celes\\OneDrive\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\NetflixLibrosApi.csproj",
         "projectName": "NetflixLibrosApi",
-        "projectPath": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\NetflixLibrosApi.csproj",
-        "packagesPath": "C:\\Users\\enzol\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\enzol\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\obj\\",
+        "projectPath": "C:\\Users\\celes\\OneDrive\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\NetflixLibrosApi.csproj",
+        "packagesPath": "C:\\Users\\celes\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\celes\\OneDrive\\Desktop\\Proyecto\\Backend\\NetflixLibrosApi\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
-          "C:\\Users\\enzol\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\celes\\AppData\\Roaming\\NuGet\\NuGet.Config"
         ],
         "originalTargetFrameworks": [
           "net8.0"
@@ -50,6 +50,10 @@
             "Google.Apis.Auth": {
               "target": "Package",
               "version": "[1.72.0, )"
+            },
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[8.0.15, )"
             },
             "Microsoft.AspNetCore.Mvc": {
               "target": "Package",

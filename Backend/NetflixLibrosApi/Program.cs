@@ -1,4 +1,5 @@
 using Libribook.Services;
+using System.Text.Json.Serialization;
 using Microsoft.EntityFrameworkCore;
 using NetflixLibrosApi.Data;
 using MySql.Data.MySqlClient;
@@ -11,9 +12,16 @@ builder.Services.AddDbContext<NetflixLibrosContext>(options =>
     )
 );
 
-builder.Services.AddControllers();
+builder.Services.AddControllers()
+    .AddJsonOptions(opts =>
+    {
+        opts.JsonSerializerOptions.ReferenceHandler = ReferenceHandler.IgnoreCycles;
+    });
 builder.Services.AddSingleton<ReseñaService>(sp =>
     new ReseñaService(builder.Configuration.GetConnectionString("DefaultConnection"))
+);
+builder.Services.AddSingleton<UsuarioService>(sp =>
+    new UsuarioService(builder.Configuration.GetConnectionString("DefaultConnection"), builder.Configuration)
 );
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
@@ -26,6 +34,32 @@ builder.Services.AddCors(options =>
                 .AllowAnyHeader()
                 .AllowAnyMethod();
     });
+});
+
+// JWT Authentication
+var jwtKey = builder.Configuration["Jwt:Key"];
+var issuer = builder.Configuration["Jwt:Issuer"];
+var audience = builder.Configuration["Jwt:Audience"];
+var keyBytes = System.Text.Encoding.UTF8.GetBytes(jwtKey);
+
+builder.Services.AddAuthentication(options =>
+{
+    options.DefaultAuthenticateScheme = Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults.AuthenticationScheme;
+    options.DefaultChallengeScheme = Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerDefaults.AuthenticationScheme;
+})
+.AddJwtBearer(options =>
+{
+    options.RequireHttpsMetadata = false;
+    options.SaveToken = true;
+    options.TokenValidationParameters = new Microsoft.IdentityModel.Tokens.TokenValidationParameters
+    {
+        ValidateIssuer = true,
+        ValidateAudience = true,
+        ValidateIssuerSigningKey = true,
+        ValidIssuer = issuer,
+        ValidAudience = audience,
+        IssuerSigningKey = new Microsoft.IdentityModel.Tokens.SymmetricSecurityKey(keyBytes)
+    };
 });
 
 var app = builder.Build();
@@ -42,6 +76,7 @@ app.UseHttpsRedirection();
 
 app.UseCors("AllowReact");
 
+app.UseAuthentication();
 app.UseAuthorization();
 
 app.MapControllers();

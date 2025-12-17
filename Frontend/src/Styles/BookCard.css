@@ -4,7 +4,7 @@
 }
 
 .book-card {
-  width: 200px;
+  width: 180px;
   background-color: #1c1c1c;
   border-radius: 12px;
   overflow: hidden;
@@ -41,3 +41,21 @@
   color: #aaa;
   margin-top: 0.2rem;
 }
+
+.admin-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  padding: 8px 6px;
+}
+
+.edit-btn, .delete-btn {
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: none;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.edit-btn { background: #2d9bf0; color: white; }
+.delete-btn { background: #ff6b6b; color: white; }

@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import { GoogleLogin } from "@react-oauth/google";
 import { jwtDecode } from "jwt-decode";
 import "../Styles/login.css";
+import { Link } from "react-router-dom";
 
 export default function LoginPage() {
     const [email, setEmail] = useState("");
@@ -16,6 +17,7 @@ export default function LoginPage() {
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({ email, password })
         });
+       
 
         if (!res.ok) {
             const error = await res.json();
@@ -51,13 +53,15 @@ export default function LoginPage() {
             <div className="login-box">
                 <h1>Iniciar sesión</h1>
 
-                <form onSubmit={handleLogin}>
+                <form onSubmit={handleLogin} className="login-form">
                     <input type="email" placeholder="Email" value={email} onChange={e => setEmail(e.target.value)} required />
                     <input type="password" placeholder="Contraseña" value={password} onChange={e => setPassword(e.target.value)} required />
                     <button type="submit">Iniciar sesión</button>
                 </form>
                 {mensaje && <p className="mensaje-error">{mensaje}</p>}
-
+                 <p style={{ marginTop: "12px" }}>
+                    ¿No tienes cuenta? <Link to="/registro">Crear cuenta</Link>
+                </p>
                 <h2>o con Google</h2>
                 <GoogleLogin
                     onSuccess={handleGoogleLoginSuccess}

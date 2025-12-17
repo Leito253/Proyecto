@@ -22,7 +22,7 @@ namespace Libribook.Controllers
             try
             {
                 var usuarioDTO = _usuarioService.CrearUsuario(dto);
-                var token = _usuarioService.GenerarJwtToken(usuarioDTO.Email);
+                var token = _usuarioService.GenerarJwtToken(usuarioDTO.Email, usuarioDTO.Rol);
                 return Ok(new { usuario = usuarioDTO, token });
             }
             catch (Exception ex)
@@ -39,8 +39,7 @@ namespace Libribook.Controllers
                 var usuarioDTO = _usuarioService.Login(dto.Email, dto.Password);
                 if (usuarioDTO == null)
                     return Unauthorized(new { mensaje = "Email o contraseña incorrectos" });
-
-                var token = _usuarioService.GenerarJwtToken(usuarioDTO.Email);
+                var token = _usuarioService.GenerarJwtToken(usuarioDTO.Email, usuarioDTO.Rol);
                 return Ok(new { usuario = usuarioDTO, token });
             }
             catch (Exception ex)
@@ -68,7 +67,7 @@ namespace Libribook.Controllers
                     usuarioDTO = _usuarioService.CrearUsuario(createDTO);
                 }
 
-                var jwt = _usuarioService.GenerarJwtToken(usuarioDTO.Email);
+                var jwt = _usuarioService.GenerarJwtToken(usuarioDTO.Email, usuarioDTO.Rol);
                 return Ok(new { usuario = usuarioDTO, token = jwt });
             }
             catch
